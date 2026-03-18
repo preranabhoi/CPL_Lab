@@ -5,5 +5,3 @@ mid=n/2
 print("sorted array",arr)
 print("Median:",arr[mid])
 print("Position of median:",mid)
-
-
